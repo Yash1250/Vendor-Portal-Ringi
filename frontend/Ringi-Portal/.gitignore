@@ -1,0 +1,28 @@
+# Node Modules
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+!.env.example
+
+# Build Files
+build/
+dist/
+.cache/
+.next/
+out/
+
+# Logs
+*.log
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Testing
+coverage/
